@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="author" content="fufuxii" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'" />
+    <title>Chinchillotchi</title>
+    <link rel="stylesheet" href="index.css" />
+    <script src="window-options.js" defer></script>
+    <script src="game.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <img src="art/main/title.png" id="title" class="title" alt="Chinchillotchi" />
+      <img src="art/main/button_min.png" id="buttonMin" class="buttonHeader" alt="Minimizar" />
+      <img src="art/main/button_close.png" id="buttonClose" class="buttonHeader" alt="Cerrar" />
+    </header>
+
+    <main>
+      <div id="score" class="score"></div>
+
+      <div id="chinchillaInfo" class="chinchillaInfo">
+        <div class="chinchillaArt">
+          <img src="art/chinchilla/chinchilla_default_1.png" id="chinchillaArt" alt="Chinchilla" />
+        </div>
+
+        <div class="bubbleState">
+          <img src="art/bubble/bubble_eat.png" id="bubbleState" alt="Lo que quiere" />
+        </div>
+
+        <div class="lifeBar">
+          <img src="art/life-bar/life_bar_100.png" id="lifeBar" alt="Vida" />
+        </div>
+
+        <button id="restartButton" class="restartButton" hidden>Reintentar</button>
+      </div>
+
+      <div id="buttonsActions" class="gridbButtonsActions">
+        <img src="art/action/button_eat.png" id="buttonEat" class="buttonAction" alt="Comer" />
+        <img src="art/action/button_pet.png" id="buttonPet" class="buttonAction" alt="Acariciar" />
+        <img src="art/action/button_sleep.png" id="buttonSleep" class="buttonAction" alt="Dormir" />
+        <img src="art/action/button_wash.png" id="buttonWash" class="buttonAction" alt="Lavar" />
+      </div>
+    </main>
+  </body>
+</html>
