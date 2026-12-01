@@ -71,7 +71,7 @@ function renderLife() {
 }
 
 function renderScore() {
-  $("score").textContent = `Puntos: ${score}  ·  Récord: ${getBest()}`;
+  $("score").textContent = `POINTS: ${score}\nRECORD: ${getBest()}`;
 }
 
 function renderChinchilla() {
@@ -183,6 +183,7 @@ function startGame() {
   playing = true;
 
   $("bubbleState").style.visibility = "visible";
+  $("lifeBar").style.visibility = "visible";
   $("restartButton").hidden = true;
 
   currentAction = -1;
@@ -205,6 +206,7 @@ function endGame() {
   applyEvent(null);
   $("chinchillaArt").src = DEAD_IMG;
   $("bubbleState").style.visibility = "hidden";
+  $("lifeBar").style.visibility = "hidden"; // el botón ocupa su lugar
   $("restartButton").hidden = false;
 }
 
@@ -213,6 +215,11 @@ document.addEventListener("DOMContentLoaded", () => {
     $(action.id).addEventListener("click", () => handleAction(index));
   });
   $("restartButton").addEventListener("click", startGame);
+  $("startButton").addEventListener("click", () => {
+    $("startScreen").hidden = true;
+    $("main").classList.remove("waiting");
+    startGame();
+  });
   preloadImages();
-  startGame();
+  $("startButton").focus(); // Enter o Espacio también inician
 });

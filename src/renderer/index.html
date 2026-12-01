@@ -17,7 +17,15 @@
       <img src="art/main/button_close.png" id="buttonClose" class="buttonHeader" alt="Cerrar" />
     </header>
 
-    <main>
+    <main id="main" class="waiting">
+      <div id="startScreen" class="startScreen">
+        <h1 class="rulesTitle">HOW TO PLAY</h1>
+        <p class="rule">1. LOOK AT THE BUBBLE</p>
+        <p class="rule">2. PRESS THE MATCHING BUTTON</p>
+        <p class="rule">3. KEEP THE HEART FULL!</p>
+        <button id="startButton" class="startButton">START</button>
+      </div>
+
       <div id="score" class="score"></div>
 
       <div id="chinchillaInfo" class="chinchillaInfo">
@@ -34,7 +42,7 @@
           <img src="art/life-bar/life_bar_100.png" id="lifeBar" alt="Vida" />
         </div>
 
-        <button id="restartButton" class="restartButton" hidden>Reintentar</button>
+        <button id="restartButton" class="restartButton" hidden>TRY AGAIN</button>
       </div>
 
       <div id="buttonsActions" class="gridbButtonsActions">
