@@ -11,6 +11,7 @@ body {
   overflow: hidden;
 }
 
+/* Capa de noche: se superpone al fondo de día con un fundido suave. */
 body::before {
   content: "";
   position: fixed;
@@ -76,8 +77,36 @@ main {
   font-size: 16px;
   line-height: 1.8;
   color: #fff;
-  text-shadow: 2px 2px 0 #d47a7c; 
+  text-shadow: 2px 2px 0 #d47a7c; /* sombra rosa sin difuminar (pixel art) */
   white-space: pre;
+}
+
+/* Contador de combo, debajo de la puntuación. */
+.combo {
+  position: absolute;
+  top: 76px;
+  left: 30px;
+  font-family: "Press Start 2P", monospace;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #fff;
+  text-shadow: 2px 2px 0 #d47a7c;
+  white-space: pre;
+  transform-origin: left center;
+}
+
+/* Con multiplicador activo, la sombra se vuelve doble y más llamativa. */
+.combo.hot {
+  text-shadow: 2px 2px 0 #f891a7, 4px 4px 0 #d47a7c;
+}
+
+.combo.pop {
+  animation: pop 0.3s steps(3);
+}
+
+@keyframes pop {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.25); }
 }
 
 .chinchillaInfo {
@@ -143,11 +172,13 @@ main {
   display: none;
 }
 
-main.waiting > :not(.startScreen) {
+/* Pantalla de inicio: mientras espera, solo se ve el panel de reglas. */
+main.waiting > :not(.startScreen):not(.pauseScreen) {
   display: none;
 }
 
-.startScreen {
+.startScreen,
+.pauseScreen {
   position: absolute;
   top: 50%;
   left: 50%;
@@ -161,7 +192,8 @@ main.waiting > :not(.startScreen) {
   color: #fff;
 }
 
-.startScreen[hidden] {
+.startScreen[hidden],
+.pauseScreen[hidden] {
   display: none;
 }
 
@@ -222,6 +254,7 @@ main.waiting > :not(.startScreen) {
   transform: scale(1.1);
 }
 
+.buttonAction.pressed,
 .buttonAction:active {
   transform: scale(0.95);
 }

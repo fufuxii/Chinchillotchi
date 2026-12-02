@@ -14,17 +14,21 @@
 
 ## 🎮 How to play
 
-1. Press **START**.
-2. Check the **bubble** to see what the chinchilla wants.
-3. Press the matching button: **+1 point** and a bit of life back.
-4. Life drains over time and the game speeds up. If the heart runs out, it's game over. Press **TRY AGAIN** to restart. Your record is saved.
+1. Press **START** ▶️
+2. Check the bubble to see what the chinchilla wants.
+3. Press the matching button: +1 point and a bit of life back,
+4. Life drains over time and the game speeds up. If the heart runs out, it's game over 🪦. Press TRY AGAIN to restart. Your record is saved.
 
 | Bubble | What happens |
 |---|---|
 | 🍉 Eat | Chinchilla munches happily |
 | 💜 Pet | Chinchilla is all smiles |
-| 💤 Sleep | The background turns to night |
-| 🫧 Wash | She gets dirty and needs a bath |
+| 💤 Sleep | The background turns to **night** |
+| 🫧 Wash | She gets **dirty** and needs a bath |
+
+🔥 **Streaks:** every 3 correct answers in a row raise your bonus (x2, x3... up to x5). A wrong answer costs life and breaks the streak.
+
+⌨️ **Keys:** `1` `2` `3` `4` press the action buttons, `P` or `Esc` pauses.
 
 ## 🚀 Run it
 
