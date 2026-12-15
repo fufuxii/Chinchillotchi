@@ -228,6 +228,7 @@ function startGame() {
   playing = true;
   paused = false;
   $("pauseScreen").hidden = true;
+  $("main").classList.remove("paused");
 
   $("bubbleState").style.visibility = "visible";
   $("lifeBar").style.visibility = "visible";
@@ -249,12 +250,14 @@ function pauseGame() {
   remainingMs = Math.max(0, tickDelayMs - (performance.now() - tickStartedAt));
   stopAnimation();
   $("pauseScreen").hidden = false;
+  $("main").classList.add("paused");
   $("resumeButton").focus();
 }
 
 function resumeGame() {
   paused = false;
   $("pauseScreen").hidden = true;
+  $("main").classList.remove("paused");
   startAnimation();
   scheduleTick(Math.max(remainingMs, 200));
 }

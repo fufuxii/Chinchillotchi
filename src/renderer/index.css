@@ -179,6 +179,7 @@ main.waiting > :not(.startScreen):not(.pauseScreen) {
 
 .startScreen,
 .pauseScreen {
+  z-index: 10; /* siempre por encima del juego */
   position: absolute;
   top: 50%;
   left: 50%;
@@ -194,6 +195,20 @@ main.waiting > :not(.startScreen):not(.pauseScreen) {
 
 .startScreen[hidden],
 .pauseScreen[hidden] {
+  display: none;
+}
+
+/* Pausa: panel más compacto y centrado; el juego se oculta (solo quedan puntos y combo). */
+.pauseScreen {
+  width: 420px;
+  text-align: center;
+}
+
+.pauseScreen .rule {
+  margin-bottom: 0;
+}
+
+main.paused > :not(.pauseScreen):not(.score):not(.combo) {
   display: none;
 }
 
