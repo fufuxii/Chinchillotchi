@@ -55,8 +55,6 @@ The installer is created in `out/make/`. Build on the platform you're targeting.
 
 ## 🗂️ Project structure
 
-## 🗂️ Project structure
-
 ```
 Chinchillotchi/
 ├── src/
