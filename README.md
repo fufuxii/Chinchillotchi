@@ -55,16 +55,29 @@ The installer is created in `out/make/`. Build on the platform you're targeting.
 
 ## 🗂️ Project structure
 
+## 🗂️ Project structure
+
 ```
-src/
-├── main/        Electron main process (index.js, preload.js)
-└── renderer/    Game: index.html, index.css, game.js, window-options.js, art/
+Chinchillotchi/
+├── src/
+│   ├── main/                  Electron main process
+│   │   ├── index.js           Creates the window, handles minimize/close
+│   │   └── preload.js         Safe bridge between the window and the main process
+│   └── renderer/              The game itself
+│       ├── art/               All the pixel art
+│       ├── index.html         Rules, pause and game screens
+│       ├── index.css          Styles
+│       ├── game.js            Game logic
+│       └── window-options.js  Minimize and close buttons
+├── forge.config.js            Build and installer settings
+├── package.json
+└── README.md
 ```
 
 Difficulty and animation speed can be tweaked in the constants at the top of `src/renderer/game.js`.
 
 ## 💕 Credits
 
-- Art and code: **fufuxii**
+- Art made by: **fufuxii**
 - Font: [Press Start 2P](https://fonts.google.com/specimen/Press+Start+2P) by CodeMan38 ([SIL OFL 1.1](https://openfontlicense.org))
 - Built with [Electron](https://www.electronjs.org) and [Electron Forge](https://www.electronforge.io)
